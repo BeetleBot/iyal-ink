@@ -1,6 +1,13 @@
 export async function onRequest(context) {
   const url = new URL(context.request.url);
 
+  const actonePath = url.hostname === 'actone.iyal.ink' && !url.pathname.startsWith('/actone')
+    ? `/actone${url.pathname}`
+    : url.pathname;
+  if (/^\/actone\/docs(?:\/index\.html|\/)?$/.test(actonePath)) {
+    return Response.redirect('https://github.com/BeetleBot/ActOne-Screenplay/wiki', 301);
+  }
+
   // Route actone.iyal.ink to the /actone directory
   if (url.hostname === 'actone.iyal.ink' && !url.pathname.startsWith('/actone')) {
     url.pathname = `/actone${url.pathname}`;

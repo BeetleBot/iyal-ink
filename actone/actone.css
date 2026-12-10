@@ -332,7 +332,7 @@ details[open] summary:after {
 details p {
   font-size:14px;
   margin-top:20px}
-details a,.docs-content a {
+details a {
   color:var(--bright);
   text-decoration:underline;
   text-underline-offset:4px}
@@ -378,146 +378,6 @@ code,kbd {
 .help-grid a:hover h2 {
   text-decoration:underline;
   text-underline-offset:8px}
-.docs-page-container {
-  width:min(1400px,calc(100% - 80px));
-  margin:60px auto 100px}
-.docs-layout {
-  display:grid;
-  grid-template-columns:235px minmax(0,720px) 160px;
-  gap:50px;
-  justify-content:center}
-.docs-sidebar,.docs-toc {
-  position:sticky;
-  top:30px;
-  max-height:calc(100vh - 60px);
-  overflow:auto;
-  align-self:start;
-  scrollbar-width:thin}
-.docs-search-input {
-  width:100%;
-  background:var(--surface);
-  color:var(--bright);
-  border:1px solid var(--border);
-  border-radius:var(--radius-sm);
-  padding:11px 12px;
-  font-size:13px;
-  margin:22px 0 12px}
-.nav-group-title {
-  font-size:10px;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  color:var(--muted);
-  margin:26px 0 10px}
-.nav-item {
-  display:block;
-  font-size:12px;
-  padding:7px 10px;
-  border-radius:var(--radius-sm);
-  color:var(--muted);
-  line-height:1.5}
-.nav-item.active {
-  background:var(--surface);
-  color:var(--bright)}
-.nav-item:hover {
-  color:var(--bright)}
-.docs-breadcrumb,.toc-title {
-  font-size:10px;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  color:var(--muted)}
-.docs-article-title {
-  font-size:46px;
-  line-height:1.13;
-  margin:22px 0}
-.docs-tags {
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  font:11px var(--font-mono);
-  color:var(--muted);
-  margin-bottom:42px}
-.docs-content {
-  font-size:15px;
-  line-height:1.85;
-  overflow-wrap:anywhere}
-.docs-content h1 {
-  font-size:32px;
-  margin:35px 0 20px}
-.docs-content h2 {
-  font-size:27px;
-  letter-spacing:-.035em;
-  margin:44px 0 20px}
-.docs-content h3 {
-  font-size:20px;
-  letter-spacing:-.025em;
-  margin:30px 0 14px}
-.docs-content p,.docs-content ul,.docs-content ol {
-  margin-bottom:20px}
-.docs-content li {
-  color:var(--muted);
-  margin:8px 0}
-.docs-content strong {
-  color:var(--fg)}
-.docs-content code,.docs-content kbd {
-  font-size:.85em;
-  background:var(--surface);
-  padding:3px 6px;
-  border-radius:4px}
-.docs-content pre code {
-  padding:0}
-.docs-content blockquote {
-  margin:25px 0;
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius-md);
-  padding:20px}
-.docs-table {
-  width:100%;
-  border-collapse:collapse;
-  font-size:12px;
-  display:block;
-  overflow:auto;
-  margin:24px 0}
-.docs-table th,.docs-table td {
-  border-bottom:1px solid var(--border);
-  padding:12px;
-  text-align:left}
-.docs-table th {
-  color:var(--bright)}
-.toc-list {
-  list-style:none;
-  padding:0;
-  margin-top:20px}
-.toc-item {
-  font-size:11px;
-  line-height:1.5;
-  margin-bottom:13px;
-  color:var(--muted)}
-.docs-article-footer {
-  display:flex;
-  gap:20px;
-  border-top:1px solid var(--border);
-  padding-top:25px;
-  margin-top:60px}
-.nav-card {
-  background:transparent;
-  border:0;
-  cursor:pointer;
-  text-align:left;
-  flex:1;
-  padding:12px 0}
-.nav-card.next {
-  text-align:right}
-.nav-card-label {
-  display:block;
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:.1em;
-  color:var(--muted)}
-.nav-card-title {
-  display:block;
-  font-size:14px;
-  margin-top:8px}
 .skip-link {
   position:absolute;
   top:-100px;
@@ -544,11 +404,6 @@ code,kbd {
 }
 
 @media(max-width:1150px) {
-  .docs-layout {
-  grid-template-columns:210px minmax(0,1fr);
-  gap:40px}
-.docs-toc {
-  display:none}
 .site-footer>span {
   display:none}
 .feature-row {
@@ -653,27 +508,6 @@ code,kbd {
   flex-direction:column;
   gap:22px;
   padding-bottom:50px}
-.docs-page-container {
-  width:calc(100% - 40px);
-  margin-top:35px}
-.docs-layout {
-  grid-template-columns:1fr;
-  gap:40px}
-.docs-sidebar {
-  position:static;
-  max-height:270px;
-  border-bottom:1px solid var(--border);
-  padding-bottom:16px}
-.docs-article-title {
-  font-size:37px}
-.docs-content {
-  font-size:14px}
-.docs-tags {
-  margin-bottom:30px}
-.docs-search-input {
-  margin-top:15px}
-.docs-sidebar .eyebrow {
-  position:static}
 }
 
 @media(prefers-reduced-motion:reduce) {
