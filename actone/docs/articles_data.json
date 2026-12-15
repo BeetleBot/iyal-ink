@@ -203,15 +203,14 @@
         "terminal",
         "command line",
         "linux",
-        "arguments",
-        "appimage"
+        "arguments"
       ],
       "relatedIds": [
         "open-file",
         "script-import",
         "welcome-screen"
       ],
-      "content": "ActOne can be launched directly from the terminal on **Linux**.\n\n### Basic Usage\n```bash\nactone [file_path]\n\n# Linux (AppImage standalone)\n./ActOne-Screenplay-x86_64.AppImage [file_path]\n```\n\nWhen launched without arguments, ActOne displays the Welcome screen.\n\nFor an AppImage download, allow the file to run as a program in your file manager's Permissions settings before opening it. If it closes immediately, run it from a terminal and include the error message when reporting the problem.\n\n### Supported File Arguments\nPassing a file path opens or imports the document directly:\n\n- **Native Projects & Screenplays**:\n  - `actone screenplay.actone` — Opens the `.actone` project bundle directly into the editor.\n  - `actone script.fountain` — Opens the Fountain screenplay directly with live formatting.\n  - `actone notes.txt` — Opens a plain text file.\n\n- **Instant Imports**:\n  - `actone draft.pdf` — Automatically converts the PDF screenplay and opens it as a project ready for editing.\n  - `actone draft.fdx` — Converts Final Draft XML into an unsaved project.\n  - `actone draft.fadein` — Converts Fade In project files into an unsaved project.\n  - `actone treatment.md` — Converts Markdown as a prose document in an unsaved project."
+      "content": "ActOne can be launched directly from the terminal on **Linux**.\n\n### Basic Usage\n```bash\nactone [file_path]\n\n# Flatpak\nflatpak run ink.iyal.actone [file_path]\n```\n\nWhen launched without arguments, ActOne displays the Welcome screen.\n\n\n\n### Supported File Arguments\nPassing a file path opens or imports the document directly:\n\n- **Native Projects & Screenplays**:\n  - `actone screenplay.actone` — Opens the `.actone` project bundle directly into the editor.\n  - `actone script.fountain` — Opens the Fountain screenplay directly with live formatting.\n  - `actone notes.txt` — Opens a plain text file.\n\n- **Instant Imports**:\n  - `actone draft.pdf` — Automatically converts the PDF screenplay and opens it as a project ready for editing.\n  - `actone draft.fdx` — Converts Final Draft XML into an unsaved project.\n  - `actone draft.fadein` — Converts Fade In project files into an unsaved project.\n  - `actone treatment.md` — Converts Markdown as a prose document in an unsaved project."
     },
     {
       "id": "scene-headings",

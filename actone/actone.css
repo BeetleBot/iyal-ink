@@ -277,8 +277,6 @@ img {
 .button.secondary {background:transparent;color:var(--bright);border-color:var(--border)}
 .button.secondary:hover {background:var(--surface)}
 .recommended-tag {font-size:10px;border:1px solid currentColor;border-radius:4px;padding:3px 5px}
-.appimage-help {margin-top:20px}
-.download-option .appimage-help p {min-height:0}
 .flatpak-dialog {
   width:min(640px,calc(100% - 32px));
   max-height:calc(100dvh - 48px);
