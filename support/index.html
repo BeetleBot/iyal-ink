@@ -43,34 +43,22 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
       font-size: 0.92rem;
       font-weight: 700;
       letter-spacing: 0.02em;
       text-decoration: none;
-      transition: transform 0.14s ease, filter 0.14s ease;
+      color: var(--fg);
+      background: var(--bg-card);
+      border: 1px solid var(--border-bright);
+      transition: all var(--transition-fast);
     }
     .gh-btn:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.08);
-    }
-    .btn-bmc {
-      background: #FFDD00;
-      color: #000000;
-    }
-    .btn-kofi {
-      background: #F16061;
-      color: #FFFFFF;
-    }
-    .btn-paypal {
-      background: #00457C;
-      color: #FFFFFF;
-    }
-    .btn-github {
-      background: #24292F;
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: var(--fg);
+      color: var(--bg);
+      border-color: var(--fg);
+      transform: translateY(-1px);
     }
     .philosophy-box {
       padding: 28px 30px;
