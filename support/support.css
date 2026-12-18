@@ -1,0 +1,224 @@
+body {
+  --lilac: #c5acf8;
+  --copy: #b5b6c4;
+  background: radial-gradient(ellipse at 72% 24%, #211c30, transparent 44%), var(--bg);
+}
+
+:focus-visible {
+  outline: 3px solid var(--lilac);
+  outline-offset: 5px;
+}
+
+main {
+  flex: 1;
+  width: min(100%, var(--max-w));
+  margin-inline: auto;
+  padding: 0 24px;
+}
+
+.support-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-content: center;
+  column-gap: 4%;
+  padding: clamp(52px, 6vw, 82px) 0;
+}
+
+.typewriter {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: screen;
+}
+
+.eyebrow, .donations, .actions a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.eyebrow {
+  font: 700 14px/1.5 var(--font-mono);
+  letter-spacing: .12em;
+  color: var(--lilac);
+  text-transform: uppercase;
+}
+
+.eyebrow svg, .expenses svg {
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+h1 {
+  margin: 20px 0 24px;
+  font-size: clamp(48px, 6vw, 74px);
+  line-height: 1.04;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+
+h1 em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  letter-spacing: -.05em;
+  color: var(--lilac);
+}
+
+.lede {
+  max-width: 480px;
+  text-wrap: pretty;
+  font-size: clamp(16px, 1.4vw, 18px);
+  line-height: 1.7;
+  color: var(--copy);
+}
+
+.lede a {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.lede a:hover, .btn-github:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.actions {
+  margin-top: 32px;
+}
+
+.actions svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.donations a {
+  justify-content: center;
+  white-space: nowrap;
+  padding: 0 21px;
+  min-height: 52px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  background: #ffffff0c;
+  border: 1px solid var(--border-bright);
+  transition: border-color .2s, background .2s;
+}
+
+.donations a:hover {
+  background: #ffffff17;
+  border-color: var(--lilac);
+}
+
+.donations .btn-bmc {
+  color: #15120d;
+  background: #ffda60;
+  border-color: transparent;
+}
+
+.donations .btn-bmc:hover {
+  background: #ffe58b;
+  border-color: transparent;
+}
+
+.btn-kofi svg { color: #ff898c; }
+.btn-paypal svg { color: #7abaff; }
+
+.btn-github {
+  width: fit-content;
+  padding-block: 10px;
+  margin-top: 12px;
+  color: var(--copy);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-github:hover, .btn-github svg {
+  color: var(--fg);
+}
+
+.funding, .principles {
+  border-top: 1px solid var(--border-bright);
+  padding: 48px 0 56px;
+}
+
+h2 {
+  font-size: clamp(26px, 2.6vw, 32px);
+  line-height: 1.25;
+  letter-spacing: -.04em;
+}
+
+.expenses {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6%;
+}
+
+.expenses svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  color: var(--lilac);
+}
+
+h3 {
+  font-size: 19px;
+  letter-spacing: -.02em;
+  margin: 16px 0 6px;
+}
+
+.expenses p, .principles p, .iyal-footer {
+  color: var(--copy);
+}
+
+.expenses p, .principles p {
+  line-height: 1.75;
+  font-size: 15px;
+}
+
+.principles {
+  display: grid;
+  grid-template-columns: 34% 1fr;
+  gap: 4%;
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 1040px) {
+  .support-hero { grid-template-columns: 1.2fr 1fr; }
+  .donations a { font-size: 14px; padding-inline: 13px; gap: 7px; }
+  .expenses { gap: 4%; }
+}
+
+@media (max-width: 800px) {
+  main { max-width: 560px; padding-inline: 20px; }
+  .support-hero { grid-template-columns: 1fr; padding: 32px 0 40px; text-align: center; }
+  .typewriter { grid-area: 1 / 1; width: min(62%, 250px); margin: 0 auto 28px; }
+  .eyebrow, .donations { justify-content: center; }
+  .eyebrow { font-size: 12px; }
+  h1 { font-size: clamp(36px, 11.5vw, 58px); margin: 12px 0 18px; }
+  .lede { margin-inline: auto; }
+  .actions { margin-top: 24px; }
+  .btn-github { margin: 10px auto 0; }
+  .funding, .principles { padding: 36px 0; }
+  .expenses, .principles { grid-template-columns: 1fr; gap: 24px; }
+  .expenses { margin-top: 28px; }
+  .expenses div { display: grid; grid-template-columns: 26px 1fr; column-gap: 16px; }
+  .expenses svg { grid-row: span 2; width: 24px; height: 24px; margin-top: 3px; }
+  h3 { margin-top: 0; }
+  .principles { gap: 16px; }
+}
+
+@media (max-width: 460px) {
+  .donations { display: grid; grid-template-columns: 1fr 1fr; }
+  .donations a { min-height: 48px; }
+  .btn-bmc { grid-column: span 2; }
+  .header-nav-btn { font-size: 12px; }
+}
